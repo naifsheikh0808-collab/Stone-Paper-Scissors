@@ -46,9 +46,9 @@ stone-paper-scissors/
 
 ## 📸 Screenshot
 
-```md id="7w5jpd"
+
 ![Game Screenshot](image.png)
-```
+
 
 ---
 
